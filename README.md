@@ -6,4 +6,4 @@ A side-by-side, annotated reading of Teortaxes' 26 Dec 2026 post on Anthropic, o
 
 Single self-contained HTML file (fonts embedded, diagrams inline SVG). Original text quoted verbatim from the wosai archive; explanations and synthesis are editorial.
 
-Also at: https://mikeyboy.tech/teortaxes-aivision/
+By Michael Tan.
